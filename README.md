@@ -9,6 +9,11 @@ Staff Software Engineer based in Athens, Greece with over 10 years of experience
 - 🤖 I build **AI coding agents** that turn a customer's procedures into running workflows and generate reusable connectors to their systems, with a focus on context and harness engineering.
 - 🔭 I also look after the platform tooling: tracing and replay testing, a versioned workflow registry with rollback, shared CI/CD components and end-to-end observability.
 
+**Open source**
+
+- 🔍 [tiered-review](https://github.com/sissythem/tiered-review) (Python): AI pull-request reviews for GitHub that spend effort in proportion to risk. A calibrated classifier triages each pull request, Claude Code reviews it at the depth it needs, and deterministic code decides what is posted, approved and merged.
+- 🧠 [brain-kit](https://github.com/sissythem/brain-kit) (Go): long-term memory for Claude Code, kept in separate compartments for an employer's work, a side project and personal life, each with its own Claude profile, vault of notes and rules about which way content may move.
+
 **Before that**
 
 Tech lead at a fintech (KYC and B2B data), researcher at NCSR Demokritos on e-science platforms and argument mining, and engineer on voice bots and Java backends.
@@ -19,6 +24,10 @@ Python · Go · Temporal · Kubernetes · AWS · PostgreSQL · ClickHouse · Rab
 
 **Writing and publications**
 
+- ✍️ [Building an AI reviewer that is allowed to merge](https://sissy.themeli.me/writing/ai-reviewer-allowed-to-merge/), 2026
+- ✍️ [Code review is the new bottleneck](https://sissy.themeli.me/writing/ai-code-review-bottleneck/), 2026
+- ✍️ [Reusable GitLab CI across many repositories](https://sissy.themeli.me/writing/reusable-gitlab-ci-across-repositories/), 2026
+- ✍️ [A monorepo that works with coding agents](https://sissy.themeli.me/writing/monorepo-with-coding-agents/), 2026
 - 📄 [A study of text representations for Hate Speech Detection](https://link.springer.com/chapter/10.1007/978-3-031-24340-0_32), Springer, 2023. Code in [hate-speech-detection](https://github.com/sissythem/hate-speech-detection)
 - 📄 [DARE platform: workflows-as-a-service for e-science on the cloud](https://joss.theoj.org/papers/10.21105/joss.02664.pdf), JOSS, 2020
 
