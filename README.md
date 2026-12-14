@@ -24,6 +24,7 @@ Python · Go · Temporal · Kubernetes · AWS · PostgreSQL · ClickHouse · Rab
 
 **Writing and publications**
 
+- ✍️ [A second brain for Claude Code, kept in compartments](https://sissy.themeli.me/writing/second-brain-in-compartments/), 2026
 - ✍️ [Building an AI reviewer that is allowed to merge](https://sissy.themeli.me/writing/ai-reviewer-allowed-to-merge/), 2026
 - ✍️ [Code review is the new bottleneck](https://sissy.themeli.me/writing/ai-code-review-bottleneck/), 2026
 - ✍️ [Reusable GitLab CI across many repositories](https://sissy.themeli.me/writing/reusable-gitlab-ci-across-repositories/), 2026
