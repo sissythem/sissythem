@@ -24,14 +24,26 @@ Tech lead at a fintech (KYC and B2B data), researcher at NCSR Demokritos on e-sc
 
 Python · Go · Temporal · Kubernetes · AWS · PostgreSQL · ClickHouse · RabbitMQ · OpenTelemetry · Grafana · Claude Code and the Agent SDK
 
-**Writing and publications**
+**Writing**
 
+Featured:
+
+<!-- featured:start -->
+- ⭐ [Building an AI reviewer that is allowed to merge](https://sissy.themeli.me/writing/ai-reviewer-allowed-to-merge/), 2026
+<!-- featured:end -->
+
+Latest:
+
+<!-- latest:start -->
 - ✍️ [Orchestrating AI agents for many customers on one platform](https://sissy.themeli.me/writing/orchestrating-ai-agents-across-customers/), 2026
 - ✍️ [A second brain for Claude Code, kept in compartments](https://sissy.themeli.me/writing/second-brain-in-compartments/), 2026
-- ✍️ [Building an AI reviewer that is allowed to merge](https://sissy.themeli.me/writing/ai-reviewer-allowed-to-merge/), 2026
 - ✍️ [Code review is the new bottleneck](https://sissy.themeli.me/writing/ai-code-review-bottleneck/), 2026
-- ✍️ [Reusable GitLab CI across many repositories](https://sissy.themeli.me/writing/reusable-gitlab-ci-across-repositories/), 2026
-- ✍️ [A monorepo that works with coding agents](https://sissy.themeli.me/writing/monorepo-with-coding-agents/), 2026
+<!-- latest:end -->
+
+[All writing →](https://sissy.themeli.me/writing/)
+
+**Publications**
+
 - 📄 [A study of text representations for Hate Speech Detection](https://link.springer.com/chapter/10.1007/978-3-031-24340-0_32), Springer, 2023. Code in [hate-speech-detection](https://github.com/sissythem/hate-speech-detection)
 - 📄 [DARE platform: workflows-as-a-service for e-science on the cloud](https://joss.theoj.org/papers/10.21105/joss.02664.pdf), JOSS, 2020
 
