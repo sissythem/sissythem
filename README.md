@@ -1,6 +1,8 @@
 ### Hi, I'm Sissy 👋
 
-Staff Software Engineer based in Athens, Greece with over 10 years of experience. I design backend platforms, and lately that means workflow orchestration where AI agents and human experts work together.
+I build the platforms that let **AI agents** do real work in production, on **scalable, distributed backends**. Staff Software Engineer based in Athens, Greece, with over 10 years of designing backend and distributed systems, and lately agentic platforms where AI agents and human experts work together.
+
+💼 Open to consulting, advisory and fractional staff engineer work on agentic platforms and distributed systems. See [what I do and selected work](https://sissy.themeli.me/).
 
 **What I'm working on**
 
@@ -24,6 +26,7 @@ Python · Go · Temporal · Kubernetes · AWS · PostgreSQL · ClickHouse · Rab
 
 **Writing and publications**
 
+- ✍️ [Orchestrating AI agents for many customers on one platform](https://sissy.themeli.me/writing/orchestrating-ai-agents-across-customers/), 2026
 - ✍️ [A second brain for Claude Code, kept in compartments](https://sissy.themeli.me/writing/second-brain-in-compartments/), 2026
 - ✍️ [Building an AI reviewer that is allowed to merge](https://sissy.themeli.me/writing/ai-reviewer-allowed-to-merge/), 2026
 - ✍️ [Code review is the new bottleneck](https://sissy.themeli.me/writing/ai-code-review-bottleneck/), 2026
@@ -34,7 +37,7 @@ Python · Go · Temporal · Kubernetes · AWS · PostgreSQL · ClickHouse · Rab
 
 **Elsewhere**
 
-[sissy.themeli.me](https://sissy.themeli.me) · [LinkedIn](https://www.linkedin.com/in/sthemeli/) · [Google Scholar](https://scholar.google.com/citations?user=Z617qUsAAAAJ) · Pronouns: she/her
+[sissy.themeli.me](https://sissy.themeli.me) · [About and experience](https://sissy.themeli.me/about/) · [LinkedIn](https://www.linkedin.com/in/sthemeli/) · [Google Scholar](https://scholar.google.com/citations?user=Z617qUsAAAAJ) · Pronouns: she/her
 
 **Outside work**
 
