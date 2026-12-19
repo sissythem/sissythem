@@ -2,7 +2,7 @@
 
 I build the platforms that let **AI agents** do real work in production, on **scalable, distributed backends**. Staff Software Engineer based in Athens, Greece, with over 10 years of designing backend and distributed systems, and lately agentic platforms where AI agents and human experts work together.
 
-💼 Open to consulting, advisory and fractional staff engineer work on agentic platforms and distributed systems. See [what I do and selected work](https://sissy.themeli.me/).
+More on [what I build and selected work](https://sissy.themeli.me/).
 
 **What I'm working on**
 
