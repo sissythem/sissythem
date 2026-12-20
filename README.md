@@ -38,9 +38,9 @@ Featured:
 Latest:
 
 <!-- latest:start -->
+- ✍️ [The tooling around a workflow platform, for engineers and coding agents](https://sissy.themeli.me/writing/workflow-platform-tooling/), 2026
 - ✍️ [Code review is the new bottleneck](https://sissy.themeli.me/writing/ai-code-review-bottleneck/), 2026
 - ✍️ [Reusable GitLab CI across many repositories](https://sissy.themeli.me/writing/reusable-gitlab-ci-across-repositories/), 2026
-- ✍️ [A monorepo that works with coding agents](https://sissy.themeli.me/writing/monorepo-with-coding-agents/), 2026
 <!-- latest:end -->
 
 [All writing →](https://sissy.themeli.me/writing/)
