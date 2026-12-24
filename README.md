@@ -16,6 +16,7 @@ More on [what I build and selected work](https://sissy.themeli.me/).
 - 🔍 [tiered-review](https://github.com/sissythem/tiered-review) (Python): AI pull-request reviews for GitHub that spend effort in proportion to risk. A calibrated classifier triages each pull request, Claude Code reviews it at the depth it needs, and deterministic code decides what is posted, approved and merged.
 - 🛡️ [taintguard](https://github.com/sissythem/taintguard) (TypeScript): data-flow control for AI agents. A proxy between an agent and its MCP tools that stops untrusted data, such as text from an email or a web page, from reaching sensitive tool arguments: it allows a value only when it is proven trusted, asks the person when the policy says to, and blocks and logs the rest.
 - 🧠 [brain-kit](https://github.com/sissythem/brain-kit) (Go): long-term memory for Claude Code, kept in separate compartments for an employer's work, a side project and personal life, each with its own Claude profile, vault of notes and rules about which way content may move.
+- 🕵️ [exposure-check](https://github.com/sissythem/exposure-check) (Python, in early development): a command-line check to run before publishing a story. It will list what in the story's files and draft could identify a source, such as GPS positions, author names in tracked changes and details that narrow a source down to a few people, and will run entirely on your machine.
 
 **Before that**
 
